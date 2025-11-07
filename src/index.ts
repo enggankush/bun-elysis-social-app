@@ -22,7 +22,7 @@ try {
 
     try {
       const testDb = db.query("SELECT 1").all();
-      console.log("DB", testDb.length > 0 ? "OK" : "issue");
+      console.log(`Db ${testDb.length > 0 ? "OK" : "issue"}`);
     } catch (e) {
       console.error("DB error", e);
     }
